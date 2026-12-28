@@ -1,0 +1,32 @@
+[model]
+mode = "mock"
+executable = "llama-cli"
+file = "models/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+context = 2048
+tokens = 160
+gpu_layers = 99
+timeout_seconds = 60
+
+[marketplace]
+url = "http://127.0.0.1:8001"
+
+[reputation]
+initial = 50
+award = 5
+bad_work = -15
+impersonation = -15
+
+[agents.mira]
+owner = "Class Club"
+skills = ["intake", "discovery"]
+permissions = ["intake", "discover", "review"]
+
+[agents.bo]
+owner = "Supply Club"
+skills = ["optimization"]
+permissions = ["accept_optimize", "catalog", "basket", "review"]
+
+[agents.cy]
+owner = "Kit Club"
+skills = ["packing"]
+permissions = ["accept_pack", "slip", "review"]
